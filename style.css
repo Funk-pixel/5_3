@@ -46,7 +46,7 @@ button {
 
 .input-address {
     width: 100%;
-    background-image: url(../img/icon/home.svg);
+    background-image: url(img/icon/home.svg);
 }
 
 .search {
@@ -55,7 +55,7 @@ button {
 
 .input-search {
     width: 300px;
-    background-image: url(../img/icon/search.svg);
+    background-image: url(img/icon/search.svg);
 
 }
 
@@ -114,8 +114,8 @@ button {
     width: 24px;
     height: 24px;
     background-color: #fff;
-    -webkit-mask: url("../img/icon/user.svg") no-repeat 50% 50%;
-    mask: url("../img/icon/user.svg") no-repeat 50% 50%;
+    -webkit-mask: url("img/icon/user.svg") no-repeat 50% 50%;
+    mask: url("img/icon/user.svg") no-repeat 50% 50%;
     background-repeat: no-repeat;
 }
 
@@ -127,8 +127,8 @@ button {
     width: 24px;
     height: 24px;
     background-color: #595959;
-    -webkit-mask: url("../img/icon/shopping-cart.svg") no-repeat 50% 50%;
-    mask: url("../img/icon/shopping-cart.svg") no-repeat 50% 50%;
+    -webkit-mask: url("img/icon/shopping-cart.svg") no-repeat 50% 50%;
+    mask: url("img/icon/shopping-cart.svg") no-repeat 50% 50%;
     background-repeat: no-repeat;
 }
 
@@ -176,19 +176,19 @@ button {
 }
 
 .pizza {
-    background: #fff1b8 url(img/promo/pizza.svg) no-repeat top -100px right -250px / 830px
+    background: #fff1b8 url("https://images.unsplash.com/photo-1574071318508-1cdbab80d002?auto=format&fit=crop&w=1000&q=85") no-repeat top -100px right -250px / 830px
 }
 
 .kebab {
-    background: #D6E4FF url(img/promo/kebab.svg) no-repeat top 45px right 40px / 450px;
+    background: #D6E4FF url("https://images.unsplash.com/photo-1529042410759-befb1204b468?auto=format&fit=crop&w=1000&q=85") no-repeat top 45px right 40px / 450px;
 }
 
 .vegetables {
-    background: #FFF566 url(img/promo/vegetables.svg) no-repeat top 0 right 0 / 825px
+    background: #FFF566 url("https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=1000&q=85") no-repeat top 0 right 0 / 825px
 }
 
 .sushi {
-    background: #FFF1F0 url(img/promo/sushi.svg) no-repeat top 10px right 15px / 500px
+    background: #FFF1F0 url("https://images.unsplash.com/photo-1579871494447-9811cf80d66c?auto=format&fit=crop&w=1000&q=85") no-repeat top 10px right 15px / 500px
 }
 
 .promo-title {
@@ -320,7 +320,7 @@ button {
 }
 
 .rating {
-    background-image: url("../img/icon/rating.svg");
+    background-image: url("img/icon/rating.svg");
     background-repeat: no-repeat;
     background-position: 0 7px;
     padding-left: 20px;
@@ -803,8 +803,8 @@ button {
         width: 24px;
         height: 24px;
         background-color: #fff;
-        -webkit-mask: url(../img/icon/logout.svg) no-repeat 50% 50%;
-        mask: url(../img/icon/logout.svg) no-repeat 50% 50%;
+        -webkit-mask: url(img/icon/logout.svg) no-repeat 50% 50%;
+        mask: url(img/icon/logout.svg) no-repeat 50% 50%;
         background-repeat: no-repeat;
         -webkit-mask-size: 20px;
         mask-size: 20px;
@@ -872,3 +872,8 @@ button {
     .container-promo .promo-title { font-size: 24px; line-height: 1.25; }
     .container-promo .promo-text { font-size: 16px; line-height: 1.35; }
 }
+
+.container-promo .promo.swiper-slide { background-size: 42% 100%; background-position: right center; }
+.container-promo .promo-title,.container-promo .promo-text { max-width: 55%; }
+.container-promo.hide { display:none; }
+@media(max-width:578px){.container-promo .promo.swiper-slide{background-size:100% 42%;background-position:center bottom;padding-bottom:155px;}.container-promo .promo-title,.container-promo .promo-text{max-width:100%;}}
